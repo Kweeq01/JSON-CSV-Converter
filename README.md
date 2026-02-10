@@ -15,7 +15,10 @@ A simple CLI tool for converting between **JSON** and **CSV** formats with error
   
 Installing `colorama` via pip:
 
+```bash
 pip install colorama  
+```
+
 ## Usage  
 Running the program:
 
